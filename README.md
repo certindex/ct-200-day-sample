@@ -40,6 +40,7 @@ See `results.txt` for the output of the run that produced the published numbers.
 
 - CAs choose which logs they submit to, so this covers two log operators, not the whole Web PKI.
 - A precertificate entry isn't a distinct certificate. The same certificate is usually logged to more than one log.
+- Leaf timestamps aren't strictly ordered within a log, so the binary-searched window edges can shift by a few entries between runs. This happened once, by 2 entries, on the 2027h1 Wyvern shard.
 - It covers one 10-minute window on one day. Percentages are scaled estimates, and the raw per-shard counts are in `window_shards.json`.
 
 ## Background
