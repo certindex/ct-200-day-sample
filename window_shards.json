@@ -1,0 +1,30 @@
+{
+ "Sectigo Elephant2026h2": {
+  "start": 2136548857,
+  "end": 2136558786,
+  "count": 9929,
+  "sampled": 1000,
+  "precerts": 856
+ },
+ "Sectigo Elephant2027h1": {
+  "start": 1364523641,
+  "end": 1364594085,
+  "count": 70444,
+  "sampled": 1000,
+  "precerts": 244
+ },
+ "DigiCert Wyvern2026h2": {
+  "start": 2274543675,
+  "end": 2274553810,
+  "count": 10135,
+  "sampled": 1000,
+  "precerts": 689
+ },
+ "DigiCert Wyvern2027h1": {
+  "start": 1056836109,
+  "end": 1056988914,
+  "count": 152805,
+  "sampled": 1000,
+  "precerts": 353
+ }
+}

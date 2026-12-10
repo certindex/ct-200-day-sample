@@ -1,0 +1,6 @@
+Sectigo Elephant2026h2 {'start': 2136548857, 'end': 2136558786, 'count': 9929, 'sampled': 1000, 'precerts': 856} {'<=7d': 845, '<=47.5d': 11}
+Sectigo Elephant2027h1 {'start': 1364523641, 'end': 1364594085, 'count': 70444, 'sampled': 1000, 'precerts': 244} {'<=47.5d': 18, '<=100d': 156, '<=200d': 70}
+DigiCert Wyvern2026h2 {'start': 2274543675, 'end': 2274553810, 'count': 10135, 'sampled': 1000, 'precerts': 689} {'<=7d': 673, '<=47.5d': 16}
+DigiCert Wyvern2027h1 {'start': 1056836109, 'end': 1056988914, 'count': 152805, 'sampled': 1000, 'precerts': 353} {'<=100d': 245, '<=200d': 99, '<=47.5d': 9}
+weighted precert-entry share by validity bucket: {'<=7d': 17.6, '<=47.5d': 3.4, '<=100d': 55.9, '<=200d': 23.2} weighted precert entries ~ 86611
+any >200d: []

@@ -1,0 +1,9 @@
+precerts parsed: 2142
+  <=7 days: 17.6%
+  7-47.5 days: 3.4%
+  47.5-100 days: 55.9%
+  100-200 days: 23.2%
+  197-199 days: 20.9%
+  ~90 days (89.5-90.5): 31.6%
+max validity days: 199.0 | over 199.0001: 0
+sampled 197-199d precerts: 154 | by issuer O: {'Amazon': 109, 'GoDaddy.com': 33, 'DigiCert Inc': 3, 'home.pl sp. z o.o.': 3, 'Microsoft Corporation': 3}
