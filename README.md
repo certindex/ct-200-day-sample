@@ -17,7 +17,7 @@ Two temporal shards each, from two operators. Shards split by expiry date, so th
 
 ## Method
 
-1. For each shard, binary-search `get-entries` for the first index with a leaf timestamp at or after 18:00:00Z and at or after 18:10:00Z. That gives the window's exact index range.
+1. For each shard, binary-search `get-entries` for the first index with a leaf timestamp at or after 18:00:00Z, and the first at or after 18:10:00Z. That gives the window's exact index range.
 2. Fetch 5 evenly spaced chunks of 200 entries per shard. Parse the precertificate from `extra_data`, then compute notAfter minus notBefore.
 3. Scale each shard's sample to its window entry count and combine.
 
